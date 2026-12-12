@@ -1,0 +1,55 @@
+.inputValue {
+    margin-top: 5px;
+    margin-bottom: 6px;
+}
+
+fieldset {
+    margin-right: 1350px;
+    margin-bottom: 10px;
+}
+
+label {
+    user-select: none;
+    -webkit-user-select: none;
+    cursor: pointer;
+}
+
+label:has(input[type="radio"]:checked) {
+    font-weight: bold;
+}
+
+.buttonSend {
+    background-color: green;
+    color: white;
+    border-radius: 20px;
+    padding: 10px 12px;
+    border-color: rgb(52, 151, 96);
+}
+
+.buttonSend:hover {
+    background-color: rgb(76, 177, 76);
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    border-color: rgb(52, 151, 96);
+}
+
+.buttonClear {
+    background-color: rgb(125, 50, 50);
+    color: white;
+    border-radius: 20px;
+    padding: 10px 12px;
+    border-color: rgb(65, 29, 29);
+}
+
+.buttonClear:hover {
+    background-color: rgb(184, 79, 79);
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    border-color: rgb(65, 29, 29);
+}
+
+.radio-label:checked {
+    accent-color: #000000;
+}

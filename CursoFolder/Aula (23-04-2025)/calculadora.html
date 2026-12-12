@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <form name="form1">
+        <label for="Number1">Número 1</label><br>
+        <input class="inputValue" type="text" name="value1" placeholder="Coloque o valor aqui."><br>
+        <label for="Number2">Número 2</label><br>
+        <input class="inputValue" type="text" name="value2" placeholder="Coloque o valor aqui."><br>
+        <fieldset>
+        <label><input type="radio" class="radio-label" name="operation" value="Adição">Adição</label><br>
+        <label><input type="radio" class="radio-label" name="operation" value="Subtração">Subtração</label><br>
+        <label><input type="radio" class="radio-label" name="operation" value="Multiplicação">Multiplicação</label><br>
+        <label><input type="radio" class="radio-label" name="operation" value="Divisão">Divisão</label><br>
+        <label><input type="radio" class="radio-label" name="operation" value="Potência">Potência</label><br>
+        <label><input type="radio" class="radio-label" name="operation" value="Fatorial">Fatorial</label><br>
+        </fieldset>
+        <input class="buttonSend" type="submit" name="enviar" value="Calcular" onclick="calculo()">
+        <input class="buttonClear" type="reset" name="limpar" value="Limpar">
+    </form>
+
+</body>
+<script src="script.js"></script>
+
+</html>
