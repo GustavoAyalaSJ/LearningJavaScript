@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tábuada com innerText e innerHTML</title>
+  <link rel="stylesheet" href="#">
+</head>
+<body>
+  <h1>Tabela Cartesiana</h1>
+
+  <form class="form1" onsubmit="mostrarTabuada(); return false;">
+    <label for="valor1">Coloque um número de 1 a 10:</label><br>
+    <input type="number" name="valor1" id="valor1" min="1" max="10" required>
+    <button type="submit">Gerar Tabuada</button>
+  </form>
+
+  <div class="main-content" id="resultado">
+  </div>
+
+  <script src="JS/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+    <script src="soma1.js"></script>
+</head>
+<body>
+    <h1>Calculadora</h1>
+    <form name="form1">
+        <label for = "Number1">Número 1</label><br>
+        <input type = "text" name = "Valor1" placeholder = "Digite um valor"><br>
+        <label for = "Number2">Número 2</label><br>
+        <input type = "text" name = "Valor2" placeholder = "Digite outro valor"><br>
+        <label><input type = "radio" name="operacao" value="Adição">Adição</label><br>
+        <label><input type = "radio" name="operacao" value="Subtração">Subtração</label><br>
+        <label><input type = "radio" name="operacao" value="Multiplicação">Multiplicação</label><br>
+        <label><input type = "radio" name="operacao" value="Divisão">Divisão</label><br>
+        <label><input type = "radio" name="operacao" value="Potência">Potência</label><br>
+        <label><input type = "radio" name="operacao" value="Fatorial">Fatorial</label><br>
+        <input type = "submit" name = "enviar" value = "Enviar" onclick="calculo()">
+        <input type = "reset" name = "limpar" value = "Limpar">
+    </form>
+    
+</body>
+</html>

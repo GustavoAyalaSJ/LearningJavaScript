@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora</title>
+</head>
+
+<body>
+    <h1>Calculadora feita em HTML / JS</h1>
+    <form>
+        <h2>Primeiro número: </h2>
+        <input type="number" id="n1" placeholder="0">
+
+        <h2>Segundo número: </h2>
+        <input type="number" id="n2" placeholder="0">
+
+        <select name="cal-options" id="options-select">
+            <option value="">Selecione</option>
+            <option value="1">Soma (+)</option>
+            <option value="2">Subtração (-) </option>
+            <option value="3">Multiplicação (*)</option>
+            <option value="4">Divisão (/)</option>
+            <option value="5">Potência (1¹)</option>
+            <option value="6">Fatorial (!)</option>
+        </select>
+
+        <button type="button" onclick="calculadoraFunction()" id="calcular-numbers">Calcular</button>
+        <button type="reset">Limpar</button>
+
+        <div>
+            <h2>Resultado:</h2>
+            <p id="result">0</p>
+        </div>
+    </form>
+
+    <script src="JS/function.js"></script>
+</body>
+
+</html>

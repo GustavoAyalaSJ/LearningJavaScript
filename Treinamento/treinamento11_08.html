@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lógica da Programação - Java Script</title>
+</head>
+
+<body>
+    <h1>Estruturas Condicionais e Estruturas de Repetição - Java Script</h1>
+
+    <script>
+        /*Exercicio 1
+        for(var i = 1; i <= 20; i++){
+            document.write(i+ "<br>");
+        }*/
+
+        /*Exercicio 2
+        var i = 10
+
+        while(i > 0){
+            document.write(i+ "<br>");
+            i--;
+        }
+        document.write("Fim da contagem!");*/
+
+        /*Exercicio 3
+        for (var i = 1; i <= 30; i++){
+            if(i % 2 == 0){
+                document.write(i +" é um número par.<br>")
+            } else {
+                document.write(i +" é um número ímpar.<br>")
+            }
+        }*/
+
+        /*Exercicio 4
+        var soma = 0
+        var i = 1;
+
+        while(i <= 100){
+            soma = soma + i;
+            i++;
+        }
+
+        document.write(soma);*/
+
+        /*Exercicio 5
+        do{
+          var senha = prompt("Escreva sua senha: ");
+
+          if(senha == "1234"){
+            document.write("Acesso permitido!")
+          } else {
+            alert("Acesso negado.")
+          }
+
+        }while(senha != 1234)*/
+
+        /*Exercicio 6
+        var numero = parseInt(prompt("Digite um número: "));
+        for (var i = 0; i <= 10; i++) {
+            var multiplicar = numero * i
+            document.write(numero + " x " + i + " = " + multiplicar + "<br>")
+        }*/
+
+        /*Exercicio 7
+        var positivo = 0;
+        var negativo = 0;
+        var contador = 10;
+
+        while (contador > 0) {
+            var numero = parseInt(prompt("Digite um número: "));
+
+            if (isNaN(numero)) {
+                alert("Número não identificado. Encerrando o programa.")
+                break;
+            } else if (numero > 0) {
+                positivo++;
+            } else if (numero < 0) {
+                negativo++;
+            }
+
+            contador--;
+        }
+
+        document.write("A quantidade números positivos digitados foram: " + positivo + "<br>" + " A quantidade de números negativos digitados foi: " + negativo);*/
+
+        /*Exercicio 8
+        do {
+            var numero = parseInt(prompt("Digite um número (entre 0 e 10): "));
+
+            if(numero >= 0 && numero <= 10){
+                alert("Você digitou um número dentro do parâmetro de 0 e 10.");
+            } else {
+                alert("Você digitou um número fora do parâmetro de 0 e 10.");
+            }
+
+        } while (numero < 0 || numero > 10)*/
+
+        /*Exercicio 9
+        var maiorNumero = 0;
+        var menorNumero = 999;
+
+        for (var i = 0; i < 8; i++) {
+            var numero = parseFloat(prompt("Digite um número: "));
+
+            if (numero > maiorNumero) {
+                maiorNumero = numero;
+            }
+
+            if (numero < menorNumero) {
+                menorNumero = numero;
+            }
+        }
+
+
+        document.write("O maior número é: " + maiorNumero + " e o menor número é: " + menorNumero);*/
+
+        /*Exercicio 10
+        do {
+            var nota;
+
+            do {
+                nota = parseFloat(prompt("Digite a nota deste aluno: "));
+
+                if (isNaN(nota) || nota < 0 || nota > 10) {
+                    alert("Nota inválida. Digite uma nota entre 0 e 10.");
+                }
+
+            } while (isNaN(nota) || nota < 0 || nota > 10);
+
+            if (nota >= 7) {
+                alert("Aprovado.");
+            } else if (nota >= 5) {
+                alert("Recuperação.");
+            } else {
+                alert("Reprovado.");
+            }
+
+            var opcao = prompt("Deseja cadastrar outro aluno? (s / n)");
+
+        } while (opcao != "n");*/
+
+
+    </script>
+
+</body>
+
+</html>

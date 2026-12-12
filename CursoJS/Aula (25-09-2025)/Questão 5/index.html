@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Venda de Álcool ou Gasolina</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <form class="form1">
+        Quantidade de litros vendidas:<br>
+        <input type="number" name="litros" id="litros" min="0"><br><br>
+        Tipo de combustível:<br>
+        <select>
+            <option value="">Selecione</option>
+            <option value="alcool">Álcool</option>
+            <option value="gasolina">Gasolina</option>
+        </select><br><br>
+        Valor a pagar por desconto:<br>
+        <input type="text" name="valor" id="valor" readonly><br><br>
+        <button type="submit" onclick="calcularDesconto()">Calcular</button>
+        <script src="js/script.js"></script>
+    </form>
+</body>
+</html>

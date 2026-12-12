@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lógica da Programação - Java Script</title>
+</head>
+
+<body>
+    <h1>Exercicios (Vetores e Matrizes) - Java Script (2)</h1>
+
+    <script>
+        /*1 - Criar um vetor de 10 posições e armazenar os números pares de 2 a 20.
+
+        const vetor = [];
+        let numero = 2;
+        let i
+
+        for (i = 0; i < 10; i++){
+            vetor[i] = numero
+            numero+=2
+        }
+
+        for (i = 0; i < 10; i++){
+            document.write(vetor[i], "<br>")
+        }
+        */
+
+        /*2 - Crie dois vetores de 10 posições de nome e sexo, o algoritmo deve ler 10 nomes e sexos e escrever uma lista com mulheres e homens.
+        const nome = [];
+        const sexo = [];
+        let contadorMulheres = 0;
+        let contadorHomens = 0;
+        let i
+
+        for (i = 0; i < 10; i++) {
+            registro = prompt("Digite o nome de alguém: ");
+            nome.push(registro);
+
+            sexualidade = prompt("Digite o sexo desta pessoa (M para Masculino / F para Feminino): ").toUpperCase();
+            sexo.push(sexualidade);
+
+            switch (sexualidade) {
+                case 'M':
+                    contadorHomens++
+                    break;
+                case 'F':
+                    contadorMulheres++
+                    break;
+                default:
+                    alert("Erro.")
+            }
+        }
+
+        document.write("--------- Lista de 10 indivíduos -----------" + "<br>" + "Mulheres informadas: " + contadorMulheres + "<br>");
+        for (i = 0; i < 10; i++) {
+            if (sexo[i] === 'F') {
+                document.write(nome[i] + "<br>")
+            }
+        }
+
+        document.write("---------------------------------------------" + "<br>" + "Homens informados: " + contadorHomens + "<br>");
+        for (i = 0; i < 10; i++) {
+            if (sexo[i] === 'M') {
+                document.write(nome[i] + "<br>")
+            }
+        }
+
+        document.write("---------------------------------------------")
+        */
+
+        /*3 - Preencher uma matriz 3x3 com números digitados pelo usuário e mostrar a soma de todos os elementos.
+        const matriz = [];
+        var soma = 0;
+        let i
+        let j
+
+        for (i = 0; i < 3; i++) {
+            matriz[i] = [];
+            for (j = 0; j < 3; j++) {
+                algarismos = parseInt(prompt("Digite um número para a linha " + i + " coluna " + j + " : "));
+                matriz[i][j] = algarismos;
+
+                soma = soma + matriz[i][j];
+            }
+        }
+        for (i = 0; i < 3; i++) {
+            for (j = 0; j < 3; j++) {
+                document.write(matriz[i][j] + " ")
+            }
+            document.write("<br>");
+        }
+
+        document.write("A soma de todos os números da matriz é: " + soma);
+        */
+
+        /*4 - Criar uma matriz 4x4 de números inteiros e somar os valores da diagonal principal.
+        const matriz = [];
+        var somaDP = 0;
+        let i
+        let j
+
+        for (i = 0; i < 4; i++){
+            matriz[i] = [];
+            for(j = 0; j < 4; j++){
+                algarismos = parseInt(prompt("Digite um número para a linha " + i + " coluna " + j + " : "));
+                matriz[i][j] = algarismos;
+            }
+            somaDP += matriz[i][i]
+        }
+
+        for (i = 0; i < 4; i++){
+            for(j = 0; j < 4; j++){
+                document.write(matriz[i][j] + " ")
+            }
+            document.write("<br>");
+        }
+
+        document.write("A soma da diagonal principal é: " + somaDP);
+        */
+
+        /*5 - Criar uma matriz 5x5 de valores inteiros, o programa deve preencher a matriz e ao final contar quantos números são pares e quantos são ímpares.
+        const matriz = [];
+        let contadorPares = 0;
+        let contadorImpares = 0;
+        let i
+        let j
+
+        for (i = 0; i < 5; i++) {
+            matriz[i] = [];
+            for (j = 0; j < 5; j++) {
+                algarismos = parseInt(prompt("Digite um número para a linha " + i + " coluna " + j + " : "));
+                matriz[i][j] = algarismos;
+
+                if (matriz[i][j] % 2 == 0) {
+                    contadorPares += 1
+                } else {
+                    contadorImpares += 1
+                }
+            }
+        }
+
+        for (i = 0; i < 5; i++) {
+            for (j = 0; j < 5; j++) {
+                document.write(matriz[i][j] + " ")
+            }
+            document.write("<br>");
+        }
+
+        document.write("A quantidade de números pares inseridos na Matriz é: " + contadorPares + "<br>" + "A quantidade de números impares inseridos na Matriz é: " + contadorImpares);
+        */
+
+    </script>
+
+</body>
+
+</html>

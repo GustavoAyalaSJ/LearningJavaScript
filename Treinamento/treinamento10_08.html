@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lógica da Programação - Java Script</title>
+</head>
+
+<body>
+    <h1>Estruturas de Repetição - Java Script</h1>
+
+    <script>
+        /*
+            var numero = parseInt(prompt("Digite um número: "));
+            var resultado
+    
+            for (var i = 0; i <= 1000; i++){
+                resultado = numero * i
+                document.write(numero+ " x "+ i + " = "+ resultado + "<br>");
+    
+                if(i % 10 === 0){
+                    document.write('<hr>');
+                }
+            }*/
+
+        /*
+        for (var ano = 1004; ano <= 2026; ano += 4) {
+            if (ano % 100 !== 0 || ano % 400 === 0) {
+                document.write(ano + "<br>");
+            } else {
+                document.write(ano + " não é bissexto. <br>");
+            }
+        }*/
+
+        /*
+        for (var i = 1; i <= 20; i++){
+            if(i % 2 == 0){
+                document.write(i  + " é considerado par. <br>");
+            } else {
+                document.write(i + " é considerado ímpar.<br>")
+            }
+        }*/
+
+        /*
+        var numero = parseInt(prompt("Digite um número para gerar uma tabela: "));
+        var i = 0;
+
+        while (i <= 10) {
+            var resultado = numero * i
+            document.write(numero + " x " + i + " = " + resultado + "<br>");
+            i++;
+        }*/
+
+        /*
+        var soma = 0
+        for (var i = 0; i <= 4; i++) {
+            var numero = parseInt(prompt("Digite um número: "));
+            soma += numero
+        }
+
+        document.write("A soma dos números deu: "+ soma);*/
+
+        /*
+        var soma = 0
+        var media = 0
+        const totalNotas = 3;
+        for (let i = 0; i < totalNotas; i++){
+            var numero = parseFloat(prompt("Digite a "+ (i + 1) + "ª nota deste aluno(a): "));
+            soma+=numero
+        }
+
+        media = soma / totalNotas;
+
+        if(media >= 5){
+            document.write("O(a) aluno(a) foi aprovado(a)."+"<br>");
+        } else {
+            document.write("O(a) aluno(a) foi reprovado(a)."+"<br>")
+        }
+        document.write("A soma dos números foi: "+ soma + " com uma média de: "+ media);*/
+
+        /*
+        var contador = 0
+
+        do {
+            var nota = parseFloat(prompt("Digite a nota de um aluno (coloque número negativo para parar): "));
+
+            if(nota == " " || isNaN(nota)){
+                alert("Programa interrompido. Nenhuma nota foi inserida.");
+                break;
+                
+            } else {
+                contador++;
+            }
+
+        } while (nota >= 0)
+
+        document.write("Foram digitadas " + (contador + 1) + " notas no sistema. ");
+        */
+
+    </script>
+</body>
+
+</html>

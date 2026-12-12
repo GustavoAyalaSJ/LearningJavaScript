@@ -1,0 +1,37 @@
+body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+        background-color: #f0f0f0;
+}
+
+.cartesiano {
+        display: grid;
+        grid-template-columns: repeat(11, 40px);
+        grid-template-rows: repeat(11, 40px);
+        gap: 1px;
+        background-color: #333;
+        width: fit-content;
+        margin: auto;
+}
+
+.cartesiano div {
+        background-color: white;
+        text-align: center;
+        line-height: 40px;
+        border: 1px solid #ccc;
+}
+
+.eixo-x {
+        background-color: #d0eaff;
+        font-weight: bold;
+}
+
+.eixo-y {
+        background-color: #ffd0d0;
+        font-weight: bold;
+}
+
+.origem {
+        background-color: #ffeb99;
+        font-weight: bold;
+}

@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lógica da Programação - Java Script</title>
+</head>
+
+<body>
+    <h1>Lógica da Programação (Exercicio de treinamento) - Java Script</h1>
+
+    <script>
+        /*Exercicio 1
+        let precoOriginal = parseInt(prompt("Digite o valor do preço: "));
+        let descontoFixo = 0.10;
+        let precoNovo = 0;
+
+        precoNovo = precoOriginal - (precoOriginal * descontoFixo);
+
+        alert("O valor final com 10% foi: "+ precoNovo);*/
+
+        /*Exercicio 2
+        let numero = parseFloat(prompt("Digite um número qualquer: "));
+
+        if(numero < 0){
+            alert("O número é negativo.");
+        } else if (numero == 0){
+            alert("O número é igual a zero.");
+        } else if (numero > 0){
+            alert ("O número é positivo. ")
+        }
+
+        if (numero % 2 == 0){
+            alert ("O número é par.");
+        } else {
+            alert ("O número é ímpar.");
+        }*/
+
+        /*Exercicio 3
+        var saldo = 2000.00;
+        var novoSaldo = 0
+        var opcao = parseInt(prompt("Escolha uma opção para visualizar sua conta de atendimento telefônico: " + "\n" + "1 - Ver Saldo." + "\n" + "2 - Recarregar" + "\n" + "3 - Fala com Atendente."));
+
+        switch (opcao) {
+            case 1:
+                alert("O seu saldo é " + saldo);
+                break;
+            case 2:
+                var saldoRecarga = parseInt(prompt("Coloque a quantidade que deseja recarregar: "));
+                    novoSaldo = saldo + saldoRecarga
+                    alert("Recarga realizada com sucesso! Novo saldo: " + novoSaldo);
+                    break;
+
+            case 3:
+                alert("Entrando em contato com Atendente, aguarde...");
+                break;
+            default:
+                alert("Opção fora do parâmetro.")
+        }*/
+
+        /*Exercicio 4
+        let i = 10
+        while (i >= 0) {
+            document.write("<br>" + i);
+            i--;
+        }
+        document.write("<br>Fogo!")*/
+
+        /*Exercicio 5
+        let somaPares = 0;
+
+        for(let i = 0; i < 20; i++){
+            if(i % 2 !== 0){
+                continue;
+            }
+            somaPares += i;
+        }
+        document.write("A soma dos números pares de 1 a 20 é : "+ somaPares);*/
+
+        /*Exercicio 6
+        let nomesCidades = [];
+        let i
+
+        for(i = 0; i < 5; i++){
+            let nome = prompt("Digite o nome de uma cidade: ");
+            nomesCidades.push(nome);
+        }
+
+        for (i = 0; i < 5; i++){
+            document.write(i + " - " + nomesCidades[i] + "<br>");
+        }*/
+
+        /*Exercicio 7
+        let numeros = [12, 45, 7, 89, 23, 1, 56];
+
+        let maior = numeros[0];
+        let menor = numeros[0];
+
+        for (let i = 1; i < numeros.length; i++){
+            if(numeros[i] > maior){
+                maior = numeros[i];
+            }
+
+            if(numeros[i] < menor){
+                menor = numeros[i];
+            }
+        }
+
+        document.write("O maior número do vetor é: "+ maior +" e o menor: "+ menor);*/
+
+        /*Exercicio 8
+        let notas = [];
+        let i;
+        let media = 0;
+        let soma = 0;
+
+        for (i = 0; i < 4; i++) {
+            let numeros = parseFloat(prompt("Digite a nota do aluno: "));
+            notas.push(numeros);
+        }
+
+        for (let i = 0; i < notas.length; i++) {
+            console.log(notas[i]);
+        }
+
+        for (i = 0; i < 4; i++) {
+            soma += notas[i];
+        }
+
+        media = soma / 4
+
+        if (media >= 7) {
+            console.log("Média das notas: " + media + " [Aprovado.]");
+        } else {
+            console.log("Média das notas: " + media + " [Reprovado.]");
+        }*/
+
+        /*Exercicio 9
+        let produtos = ["Teclado", "Cadeira", "Pneu", "Banana", "Lampada", "Papel", "Lápis"];
+        let produtoBuscar = "Pneu";
+        let encontrado = false;
+
+        for (let i = 0; i < produtos.length; i++){
+            if(produtos[i] === produtoBuscar){
+                console.log("Produto encontrado! No indíce "+ i + " do vetor.");
+                encontrado = true;
+                break;
+            }
+        }
+            
+        if (!encontrado) {
+           console.log("Produto não encontrado.");
+        }*/
+
+        /*Exercicio 10
+        let arrayNumero = [-20, -5, 0, 2, 5, 6, 10, 19, 23];
+
+        const resultado = arrayNumero.filter(numero => numero > 0).map(numero => numero * 2);
+
+        console.log(resultado);*/
+    </script>
+</body>
+
+</html>

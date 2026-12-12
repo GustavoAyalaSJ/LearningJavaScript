@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lógica da Programação - Java Script</title>
+</head>
+
+<body>
+    <h1>Exercicios (Vetores e Matrizes) - Java Script (3)</h1>
+
+    <script>
+        /* 1 - Faça um vetor denominado A que armazene 6 números inteiros. O programa deve executar os seguintes passos:
+        // a) Atribua os seguintes valores A esse vetor: 1, 0, 5,-2,-5, 7;
+        // b) Armazene em uma variável inteira (simples) a soma entre os valores das posições A[0], A[1] e A[5] do vetor e mostre na tela esta soma;
+        // c) Modifique o vetor na posição 4, atribuindo a esta posição o valor 100;
+        // d) Mostre na tela cada valor do vetor A, um em cada linha.
+
+        const vetorA = [1, 0, 5, -2, -5, 7];
+        let soma = 0;
+        let i
+
+        for(i = 0; i < 6; i++){
+            soma = vetorA[0] + vetorA[1] + vetorA[5]
+            vetorA[4] = 100;
+        }
+
+        document.write("Vetor: "+ vetorA.join(", ") + "<br>" + "A soma das posições selecionadas do vetor é: "+ soma);
+        */
+
+        /* 2 - Crie um programa que lê 6 valores inteiros e, em seguida, mostre na tela os valores lidos.
+        let vetorInt = [];
+        let i
+
+        for (i = 0; i < 6; i++) {
+            algarismo = parseInt(prompt("Digite um valor qualquer (inteiro): "));
+            vetorInt.push(algarismo);
+        }
+
+        document.write("Vetor: " + vetorInt.join(", "));
+        */
+
+        /* 3 - Crie um vetor que armazena números decimais e calcule o quadrado dos componentes deste vetor, 
+        // armazenando o resultado em outro vetor. Imprindo todos os conjuntos de 10 elementos cada.
+        let vetorFloat = [];
+        let vetorQuadrado = [];
+        let i
+
+        for (i = 0; i < 10; i++) {
+            algarismo = parseFloat(prompt("Digite um valor qualquer (decimais): "));
+            vetorFloat.push(algarismo);
+
+            vetorQuadrado.push(algarismo * algarismo);
+        }
+
+        document.write("Vetor:  "+ vetorFloat.join(", ") + "<br>" + "Vetor ao Quadrado: "+ vetorQuadrado.join(", "));
+        */
+
+        /* 4 - Faça um programa que leia um vetor de 8 posições e, 
+        // em seguida, leia também dois valores X e Y quaisquer correspondentes a duas posições no vetor. 
+        // Ao final, seu programa deve escrever a soma dos valores encontrados nas respectivas posições X e Y .
+
+        let vetor = [];
+        let i;
+
+        for (i = 0; i < 8; i++) {
+            algarismo = parseInt(prompt("Digite um valor qualquer (inteiro): "));
+            vetor.push(algarismo);
+        }
+
+        let posX = parseInt(prompt("Escolha um valor inserido da posição do vetor (de 0 a 8): "));
+        let posY = parseInt(prompt("Escolha um outro valor inserido da posição do vetor (de 0 a 8): "));
+
+        let valX = vetor[posX];
+        let valY = vetor[posY];
+        let soma = valX + valY;
+
+        document.write("A soma dos números das posição "+ posX + " e "+ posY + " é: "+ soma);
+        */
+
+        /* 5 - Leia um vetor de 10 posições. Contar e escrever quantos valores pares ele possui.
+        let vetor = [];
+        let contadorPares = 0;
+        let i
+
+        for (i = 0; i < 10; i++){
+            algarismo = parseInt(prompt("Digite um valor qualquer (inteiro): "));
+            vetor.push(algarismo);
+
+            if(vetor[i] % 2 == 0){
+                contadorPares++
+            }
+        }
+
+        document.write("Vetor: "+ vetor.join(", ") + "<br>" + "A quantidade de pares inseridos no vetor foram: "+ contadorPares);
+        */
+
+        /* 6 - Faça um programa que receba do usuário um vetor com 10 posições. Em seguida, deverá ser impresso o maior e o menor elemento do vetor.
+        let vetor = [];
+        let maiorElement;
+        let menorElement;
+        let i
+
+        for (i = 0; i < 10; i++) {
+            algarismo = parseInt(prompt("Digite um número qualquer inteiro: "));
+            vetor.push(algarismo)
+        }
+
+        maiorElement = vetor[0];
+        menorElement = vetor[0];
+
+        for (i = 0; i < 10; i++) {
+            if (vetor[i] > maiorElement) {
+                maiorElement = vetor[i];
+            }
+
+            if (vetor[i] < menorElement) {
+                menorElement = vetor[i];
+            }
+        }
+
+        document.write("O maior número do vetor é: " + maiorElement + " e o menor: " + menorElement);
+        */
+
+        /* 7 - Escreva um programa que leia 10 números inteiros e os armazene em um vetor. 
+        // Imprima o vetor, o maior elemento e a posição que ele se encontra.
+        let vetor = [];
+        let maiorElement;
+        let numberPos = 0;
+        let i
+
+        for (i = 0; i < 10; i++) {
+            algarismo = parseInt(prompt("Digite um número qualquer inteiro: "));
+            vetor.push(algarismo)
+        }
+
+        maiorElement = vetor[0];
+
+        for (i = 0; i < 10; i++) {
+            if (vetor[i] > maiorElement) {
+                maiorElement = vetor[i];
+                numberPos = i;
+            }
+        }
+
+        document.write("Vetor: " + vetor.join(", ") + "<br>" + "O maior número do vetor é: " + maiorElement + " na posição: " + numberPos);*/
+
+        /* 8 - Crie um programa que lê 6 valores inteiros e, em seguida, mostre na tela os valores lidos na ordem inversa.
+        let vetor = [];
+        let vetorInverso = [];
+        let i
+
+        for (i = 0; i < 6; i++){
+            algarismo = parseInt(prompt("Digite um número qualquer inteiro: "));
+            vetor.push(algarismo)
+        }
+
+        for (i = 6; i >= 0; i--){
+            vetorInverso.push(vetor[i]);
+        }
+
+        document.write("Vetor: "+ vetor.join(" ") + "<br>" + "Vetor invertido: "+ vetorInverso.join(" "));
+        */
+
+        /* 9 - Crie um programa que lê 6 valores inteiros, em seguida, faça um outro vetor para localizar valores pares e 
+        // mostre na tela os valores lidos na ordem inversa.
+        let vetor = [];
+        let vetorInversoPares = [];
+        let i
+
+        for (i = 0; i < 6; i++) {
+            algarismo = parseInt(prompt("Digite um número qualquer inteiro: "));
+            vetor.push(algarismo)
+        }
+
+        for (i = 6; i >= 0; i--) {
+            if (vetor[i] % 2 == 0) {
+                vetorInversoPares.push(vetor[i]);
+            }
+        }
+
+        document.write("Vetor: " + vetor.join(" ") + "<br>" + "Vetor invertido: " + vetorInversoPares.join(" "));
+        */
+
+        /* 10 - Faça um programa para ler a nota da prova de 15 alunos e armazene num vetor, calcule e imprima a média geral.
+        let notas = [];
+        let mediaGeral = 0;
+        let soma = 0
+        let i
+
+        for (i = 0; i < 10; i++) {
+            algarismo = parseInt(prompt("Digite a nota de provas do aluno " + i + " : "));
+            notas.push(algarismo);
+        }
+
+        for (i = 0; i < 10; i++) {
+            soma = soma + notas[i];
+        }
+
+        mediaGeral = soma / notas.length
+
+        document.write("A soma de notas da turma foi: " + mediaGeral);
+        */
+
+        /* 11 - Leia uma matriz 4 x 4, conte e escreva quantos valores maiores que 10 ela possui.
+        let matriz = [];
+        let maiorNumber = 0;
+        let i
+        let j
+
+        for (i = 0; i < 4; i++) {
+            matriz[i] = [];
+            for (j = 0; j < 4; j++) {
+                algarismos = parseInt(prompt("Digite um número para a linha " + i + " coluna " + j + " : "));
+                matriz[i][j] = algarismos;
+            }
+        }
+
+        for (i = 0; i < 4; i++){
+            for(j = 0; j < 4; j++){
+                if(matriz[i][j] > 10){
+                    maiorNumber++
+                }
+            }
+        }
+    
+        for (i = 0; i < 4; i++){
+            for(j = 0; j < 4; j++){
+                document.write(matriz[i][j] + " ");
+            }
+            document.write("<br>");
+        }
+
+        document.write("A matriz é composta de "+ maiorNumber + " números maiores que 10.");
+        */
+
+        /* 12 - Declare uma matriz 5 x 5. Preencha com 1 a diagonal principal e com 0 os demais elementos. 
+        // Escreva ao final a matriz obtida.
+        let matriz = [];
+        let i
+        let j
+
+        for (i = 0; i < 5; i++) {
+            matriz[i] = [];
+            for (j = 0; j < 5; j++) {
+                if (i == j) {
+                    matriz[i][j] = 1
+                } else {
+                    matriz[i][j] = 0
+                }
+            }
+        }
+
+        for (i = 0; i < 5; i++) {
+            for (j = 0; j < 5; j++) {
+                document.write(matriz[i][j] + " ");
+            }
+            document.write("<br>");
+        }
+        */
+
+        /* 13 - Faça um programa que preenche uma matriz 4 x 4 com o produto do valor da linha e da coluna de cada elemento. 
+        // Em seguida, imprima na tela a matriz. 
+        let matriz = [];
+        let i
+        let j
+
+        for (i = 0; i < 5; i++) {
+            matriz[i] = [];
+            for (j = 0; j < 5; j++) {
+                matriz[i][j] = i * j
+            }
+        }
+
+        for (i = 0; i < 5; i++) {
+            for (j = 0; j < 5; j++) {
+                document.write(matriz[i][j] + " ");
+            }
+            document.write("<br>");
+        }
+        */
+
+        /* 14 - Leia uma matriz 4 x 4, imprima a matriz e retorne a localização (linha e a coluna) do maior valor.
+        let matriz = [];
+        let maiorElement = 0;
+        let linePost;
+        let cosPos;
+        let i
+        let j
+
+        for (i = 0; i < 4; i++) {
+            matriz[i] = [];
+            for (j = 0; j < 4; j++) {
+                algarismos = parseInt(prompt("Digite um número para a linha " + i + " coluna " + j + " : "));
+                matriz[i][j] = algarismos;
+            }
+        }
+
+        maiorElement = matriz[0];
+
+        for (i = 0; i < 4; i++) {
+            for (j = 0; j < 4; j++) {
+                if (matriz[i][j] > maiorElement) {
+                    maiorElement = matriz[i][j];
+                    linePos = i;
+                    cosPos = j;
+                }
+            }
+        }
+
+        for (i = 0; i < 4; i++) {
+            for (j = 0; j < 4; j++) {
+                document.write(matriz[i][j] + " ");
+            }
+            document.write("<br>");
+        }
+
+        document.write("O maior elemento da Matriz se encontra na posição da linha "+ i + " com a coluna " + j);
+        */
+
+        // 15 - Leia uma matriz 5 x 5. Leia também um valor X. 
+        // O programa deverá fazer uma busca desse valor na matriz e, ao final, 
+        // escrever a localização (linha e coluna) ou uma mensagem de “N encontrado”.
+
+
+    </script>
+
+</body>
+
+</html>

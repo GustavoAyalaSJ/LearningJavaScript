@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lógica da Programação - Java Script</title>
+</head>
+
+<body>
+    <h1>Exercício 2 (Básico de Programação e Estruturas Condicionais) - Java Script</h1>
+
+    <script>
+        /*Questão 1
+        var nome = prompt("Digite o nome do aluno: ");
+        var nota1 = parseFloat(prompt("Digite a primeira nota: "));
+        var nota2 = parseFloat(prompt("Digite a segunda nota: "));
+        var nota3 = parseFloat(prompt("Digite a terceira nota: "))
+        var media = 0
+
+        media = (nota1 + nota2 + nota3) / 3
+
+        alert ("A média do aluno(a) é aproxidamente: "+ media)*/
+
+        /*Questão 2
+        var numero = parseInt(prompt("Digite um número: "));
+
+        if (numero === " " || isNaN(numero)){
+            alert("Nenhum número inserido.")
+        } else if (numero % 2 == 0){
+            alert("Este número é par!")
+        } else {
+            alert("Este número é impar!")
+        }*/
+
+        /*Questão 3
+        var nome = prompt("Digite o seu nome: ");
+        var idade = parseInt(prompt("Digte a sua idade: "));
+
+        if(idade >= 18){
+            alert("Maior de idade.")
+        } else {
+            alert("Menor de idade.")
+        }*/
+
+        /*Questão 4
+        var numero1 = parseFloat(prompt("Digite o primeiro número: "));
+        var numero2 = parseFloat(prompt("Digite o segundo número:  "));
+        var opcao = parseInt(prompt("Escolha uma opção para exibir o resultado final: " + "\n" + "1 - Soma" + "\n" + "2 - Subtração" + "\n" + "3 - Multiplicação" + "\n" + "4 - Divisão"));
+
+        if (opcao < 1 || opcao > 4) {
+            alert("Valor fora do parâmetro da calculadora.")
+        }
+
+        switch (opcao) {
+            case 1:
+                var soma = numero1 + numero2
+                alert("O resultado da soma foi: " + soma);
+                break;
+            case 2:
+                var subtracao = numero1 - numero2
+                alert("O resultado da subtração foi: " + subtracao);
+                break;
+            case 3:
+                var multiplicacao = numero1 * numero2
+                alert("O resultado da multiplicação foi: " + multiplicacao);
+                break;
+            case 4:
+                var divisao = numero1 / numero2
+                if (numero2 == 0) {
+                    alert("Erro! Operação inválida.")
+                    break;
+                } else {
+                    alert("O resultado da divisão foi: " + divisao);
+                    break;
+                }
+        }*/
+
+        /*Questão 5
+        var nota1 = parseFloat(prompt("Digite a primeira nota: "));
+        var nota2 = parseFloat(prompt("Digite a segunda nota: "));
+        var nota3 = parseFloat(prompt("Digite a terceira nota: "));
+        var media = 0;
+
+        media = (nota1 + nota2 + nota3) / 3
+
+        if (media >= 7){
+            alert("Este(a) aluno(a) foi aprovado(a).")
+        } else if (media > 5 && media < 7){
+            alert("Este(a) aluno(a) está de recuperação.")
+        } else {
+            alert("Este(a) aluno(a) foi reprovado(a).")
+        }*/
+
+        /* Questão 6
+        var user = prompt("Digite o nome de usuário.");
+        var password = prompt("Digite uma senha: ");
+
+        if (user === 'admin' && password === '1234'){
+            alert("Login realizado com sucesso.")
+        } else {
+            alert("Usuário ou senha inválidos.")
+        }*/
+
+        /*Questão 7
+        var valorOriginal = parseFloat(prompt("Digite o valor de compra: "));
+
+        if (valorOriginal > 0 && valorOriginal <= 100) {
+            alert("O valor original de compra: R$ " + valorOriginal + "\n" + "Desconto aplicado: 0%." + "\n" + "Valor final: R$ " + valorOriginal);
+        } else if (valorOriginal > 100 && valorOriginal <= 500) {
+            var desconto10 = valorOriginal * 0.10
+            var valorDescontado1 = valorOriginal - desconto10
+            alert("O valor original de compra: R$ " + valorOriginal + "\n" + "Desconto aplicado: 10% " + "\n" + "Valor final: R$ " + valorDescontado1);
+        } else {
+            var desconto20 = valorOriginal * 0.20
+            var valorDescontado2 = valorOriginal - desconto20
+            alert("O valor original de compra: R$ " + valorOriginal + "\n" + " Desconto aplicado: 20% " + "\n" + "Valor final: R$ " + valorDescontado2);
+        }*/
+
+        /*Questão 8
+        var opcaoCor = parseInt(prompt("Escolha uma cor: " + "\n" + "1 - Vermelho" + "\n" + "2 - Azul" + "\n" + "3 - Verde" + "\n" + "4 - Amarelo" + "\n" + "5 - Preto"));
+
+        if (opcaoCor < 1 || opcaoCor > 5) {
+            alert("Opção fora do parâmetro.")
+        }
+        switch (opcaoCor) {
+            case 1:
+                alert("A cor escolhida foi: Vermelho.");
+                break;
+            case 2:
+                alert("A cor escolhida foi: Azul.");
+                break;
+            case 3:
+                alert("A cor escolhida foi: Verde.");
+                break;
+            case 4:
+                alert("A cor escolhida foi: Amarelo.");
+                break;
+            case 5:
+                alert("A cor escolhida foi: Preto.");
+                break;
+        }*/
+
+        /*Questão 9
+        var lado1 = parseFloat(prompt("Digite o primeiro lado: "));
+        var lado2 = parseFloat(prompt("Digite o segundo lado: "));
+        var lado3 = parseFloat(prompt("Digite o terceiro lado: "));
+
+        if (lado1 < lado2 + lado3 && lado2 < lado1 + lado3 && lado3 < lado1 + lado2) {
+            if (lado1 == lado2 && lado1 == lado3) {
+                alert("Triângulo Equilátero.");
+            } else if (lado1 == lado2 && lado1 != lado3) {
+                alert("Triângulo Isósceles.");
+            } else {
+                alert("Triângulo Escaleno.");
+            }
+        } else {
+            alert("Os lados não formam um triângulo.")
+        }*/
+
+        /*Questão 10
+        var nome = prompt("Digite o seu nome: ");
+        var idade = parseInt(prompt("Digite a sua idade: "))
+        var sexo = prompt("Digite o seu sexo (M para Masculino e F para Feminino): ");
+        var categoriaIngresso = parseInt(prompt("Escolha a categoria do seu ingresso: " + "\n" + "1 - Pista" + "\n" + "2 - Área VIP" + "\n" + "3 - Camarote"));
+        var valorIngresso = 0
+        var nomeCategoria = ""
+        var situacao = ""
+        var continuar = true;
+
+        if (nome === null || nome.trim() === "") {
+            alert("Nome não informado.");
+            continuar = false;
+        }
+
+        if (idade === " " || isNaN(idade)) {
+            alert("Idade não informada.");
+            continuar = false;
+        }
+
+        if (sexo !== 'M' && sexo !== 'm' && sexo !== 'F' && sexo !== 'f') {
+            alert("Valor inválido ou não informado.");
+            continuar = false;
+        }
+
+        if (categoriaIngresso < 1 || categoriaIngresso > 3) {
+            alert("Erro! Inserção de valor de ingresso fora do parâmetro.");
+            continuar = false;
+        }
+
+        if (continuar) {
+            if (idade < 16) {
+                situacao = "Você não pode participar."
+            } else if (idade == 16 || idade == 17) {
+                situacao = "Você só pode entrar com autorização."
+            } else {
+                situacao = "Acesso liberado."
+            }
+
+            switch (categoriaIngresso) {
+                case 1:
+                    valorIngresso = 80;
+                    nomeCategoria = "Pista";
+                    break;
+                case 2:
+                    valorIngresso = 150;
+                    nomeCategoria = "Área VIP";
+                    break;
+                case 3:
+                    valorIngresso = 300;
+                    nomeCategoria = "Camarote";
+                    break;
+
+            }
+
+            alert("Informação de Cadastro para o Evento: "
+                + "\n" + "Nome: " + nome + "\n" + "Idade: " + idade + "\n" +
+                "Sexo: " + sexo + "\n" + "Categoria Escolhida: " + nomeCategoria + "\n" + "Valor: " + valorIngresso + "\n" + "Situação de Cadastro: " + situacao
+            );
+        }*/
+
+    </script>
+
+</body>
+
+</html>

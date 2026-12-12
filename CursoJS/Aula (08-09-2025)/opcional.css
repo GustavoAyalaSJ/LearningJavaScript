@@ -1,0 +1,10 @@
+dialog::backdrop {
+  background-color: rgba(146, 255, 231, 0.3);
+}
+
+dialog{
+    border: none;
+    border-radius: .9rem;
+    box-shadow: 0 0 1em rgba(31, 126, 113, 0.438);
+    width: 80%;
+}

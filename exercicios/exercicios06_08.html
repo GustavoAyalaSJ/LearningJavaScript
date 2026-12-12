@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lógica da Programação - Java Script</title>
+</head>
+
+<body>
+    <h1>Exercicios (Estruturas Condicionais) - Java Script</h1>
+
+    <script>
+        /*Exercicio 1
+        var salario = parseFloat(prompt("Digite o seu salário mensal: "));
+        var idade = parseInt(prompt("Digite a sua idade: "));
+        var temNomeSujo = prompt("Você tem nome sujo? Digite true or false para responder.");
+
+        if(temNomeSujo !== 'true' && temNomeSujo !== 'false'){
+            alert("Erro ao processar os dados. Nota: Responda a última pergunta com 'true' ou 'false'. ")
+        }
+
+        if (idade >= 21 && idade <= 65 && salario > 2000.00 && temNomeSujo == 'false'){
+            alert("Você tem empréstimo aprovado.");
+        } else {
+            alert("Você não atende aos requisitos para receber empréstimo.")
+        }*/
+
+        /*Exercicio 2
+        var numero1 = parseFloat(prompt("Digite o primeiro número: "));
+        var numero2 = parseFloat(prompt("Digite o segundo número: "));
+        var opcao = parseFloat(prompt("Escolha uma opção para calcular estes números:  " + "\n" + "1 - Somar" + "\n" + "2 - Subtrair" + "\n" + "3 - Multiplicar" + "\n" + "4 - Dividir"));
+
+        if (opcao < 1 || opcao > 4) {
+            alert("Escolha fora do parâmetro. ")
+        }
+
+        switch (opcao) {
+            case 1:
+                var somar = numero1 + numero2
+                alert("A soma dos números foi: " + somar);
+                break;
+            case 2:
+                var subtrair = numero1 - numero2
+                alert("A subtração dos números foi: " + subtrair);
+                break;
+            case 3:
+                var multiplicar = numero1 * numero2
+                alert("A multiplicação dos números foi: " + multiplicar);
+                break;
+            case 4:
+                var dividir = numero1 / numero2
+                if (dividir == 0) {
+                    alert("Erro! Operação inválida.");
+                    break;
+                } else {
+                    alert("A divisão dos números foi: " + dividir);
+                    break;
+                }
+        }*/
+
+        /*Exercício 3
+        var temperatura = parseFloat(prompt("Escreva a temperatura atual em Graus Celsius (°C):"));
+        var estaChovendo = prompt("Está chovendo? digite 'true' ou 'false'.");
+
+        if (estaChovendo != 'true' && estaChovendo != 'false') {
+            alert("Resposta inválida! Escreva 'true' ou 'false'.")
+        }
+
+        if (temperatura < 15 || estaChovendo == 'true') {
+            alert("Leve um casaco e/ou guarda-chuva!")
+        } else if (temperatura >= 15 && temperatura <= 25 && estaChovendo == 'false') {
+            alert("O clima está agradável, use roupas leves.")
+        } else if (temperatura > 25 && estaChovendo == 'false') {
+            alert("Dia quente! Não se esqueça de beber água.")
+        }*/
+
+        /*Exercicio 4
+        var valorTotal = parseFloat(prompt("Digite o valor de compra total: "));
+        var codigo = parseInt(prompt("Digite o código de categoria do cliente (1 a 3): "));
+        var valorFinal = 0
+
+        if (codigo < 1 || codigo > 3) {
+            alert("Código inválido ou fora do parâmetro. ")
+        }
+
+        switch (codigo) {
+            case 1:
+                var descontoComum = 0
+                valorFinal = valorTotal - descontoComum
+                alert("O valor final da compra foi: " + valorFinal + " com 0% de desconto.");
+                break;
+
+            case 2:
+                var descontoVIP = valorTotal * 0.10
+                valorFinal = valorTotal - descontoVIP
+                alert("O valor final da compra foi: " + valorFinal + " com 10% de desconto.");
+                break;
+
+            case 3:
+                var descontoFuncionario = valorTotal * 0.20
+                valorFinal = valorTotal - descontoFuncionario
+                alert("O valor final da compra foi: " + valorFinal + " com 20% de desconto.");
+                break;
+
+        }*/
+
+        /* Exercicio 5
+        var idade = parseInt(prompt("Digite a sua idade: "));
+        var estaComSintomasGraves = prompt("Está com sintomas graves? digite 'true' ou 'false'.");
+
+        if (estaComSintomasGraves != 'true' && estaComSintomasGraves != 'false') {
+            alert("Resposta inválida! Escreva 'true' ou 'false'.")
+        }
+
+        if(idade >= 80 || estaComSintomasGraves == 'true'){
+            alert("Prioridade Vermelha - Atendimento Imediato.");
+        } else if (idade >= 60 && idade <= 79 && estaComSintomasGraves == 'false'){
+            alert("Prioridade Amarela - Atendimento Preferencial.")
+        } else if (idade < 60 && estaComSintomasGraves == 'false'){
+            alert("Proiridade Verde - Atendimento Comum.")
+        }*/
+
+
+    </script>
+</body>
+
+</html>

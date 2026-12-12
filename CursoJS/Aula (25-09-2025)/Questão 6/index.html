@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Produtos</title>
+    <link href="css/style.css" rel="stylesheet">
+</head>
+
+<body>
+    <form class="form1">
+        <label for="number1">Escreva o nome do produto:</label><br>
+        <input type="text" name="valor1" id="valor1" placeholder="Digite aqui!"><br><br>
+        <label for="quantidade1">Quantidade adquirida do produto:</label><br>
+        <input type="number" name="quantidade" id="quantidade" min="0"><br><br>
+        <label for="preço">Escreva o preço unitário:</label><br>
+        <input type="text" name="preço1" id="preço1"><br><br>
+        <button type="submit" onclick="calcular()">Calcular</button><br><br>
+
+        Totalizando:
+        <input type="text" name="total" id="total" readonly><br><br>
+        O desconto a pagar:
+        <input type="text" name="desconto" id="desconto" readonly><br><br>
+        Preço Final:
+        <input type="text" name="preço2" id="preço2" readonly><br><br>
+    </form>
+    <script src="JS/script.js"></script>
+</body>
+
+</html>

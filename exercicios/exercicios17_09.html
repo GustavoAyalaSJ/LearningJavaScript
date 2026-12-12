@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lógica da Programação - Java Script</title>
+</head>
+
+<body>
+    <h1>Exercicios (Vetores) - Java Script</h1>
+    <script>
+        /* 1) Crie um vetor contendo 10 números inteiros. Utilize uma estrutura de repetição for para percorrer o vetor e exibir todos os seus elementos no console.
+        const numeros = [];
+        let i
+        for(i = 0; i < 10; i++){
+            valores = parseInt(prompt("Digite um número inteiro qualquer: "));
+            numeros.push(valores)
+        }
+
+        console.log(numeros + " ");
+        */
+
+        /* 2) Utilizando uma estrutura de repetição, solicite ao usuário que informe 5 nomes. Cada nome informado deverá ser armazenado no vetor. Ao final, exiba todos os nomes armazenados.
+        
+        const nomes = [];
+        let i
+        for(i = 0; i < 5; i++){
+            registro = prompt("Digite um nome qualquer: ");
+            nomes.push(registro);
+        }
+
+        document.write(nomes + " ");
+        */
+
+        /* 3) Crie um vetor contendo 10 números inteiros. Percorra o vetor utilizando uma estrutura de repetição e utilize uma estrutura condicional para identificar e exibir somente os números pares.
+        const numeros = [];
+        let i
+        for (i = 0; i < 10; i++) {
+            valores = parseInt(prompt("Digite um número inteiro qualquer: "));
+
+            if (valores % 2 == 0) {
+                numeros.push(valores);
+            }
+        }
+
+        document.write(numeros+ " ");
+        */
+
+        /* 4) Utilizando uma estrutura de repetição, solicite ao usuário 8 números inteiros e armazene-os no vetor. Depois, percorra o vetor e informe:
+        // a) A quantidade de números positivos
+        // b) A quantidade de números negativos;
+        // c) A quantidade de números iguais a zero.
+
+        const numeros = [];
+        let contadorPos = 0;
+        let contadorNeg = 0;
+        let zero = 0
+        let i
+        for (i = 0; i < 8; i++) {
+            valores = parseInt(prompt("Digite um número qualquer: "));
+            numeros.push(valores);
+
+            if (valores > 0) {
+                contadorPos++
+            } else if (valores < 0) {
+                contadorNeg++
+            } else {
+                zero++
+            }
+        }
+
+        document.write("------------------" + "<br>" + "Resultado Final: " + "<br>" + "------------------" + "<br>" + "Vetor: "
+            + numeros + "<br>" + "------------------" + "<br>" + "Quantidade de números positivos no vetor: " + contadorPos + "<br>"
+            + "Quantidade de números negativos no vetor: " + contadorNeg + "<br>" + "Quantidade de números igual a zero no vetor: " + zero);
+        */
+
+        /* 5) Crie um vetor contendo 10 números inteiros. Percorra o vetor utilizando uma estrutura de repetição e determine qual é o maior número armazenado.
+        // Não utilize Math.max().
+
+        const numeros = [];
+        let i
+        for (i = 0; i < 10; i++) {
+            valores = parseInt(prompt("Digite um número qualquer: "));
+            numeros.push(valores);
+        }
+
+        let maiorNumero = numeros[0];
+
+        for (let i = 1; i < 10; i++) {
+            if (numeros[i] > maiorNumero) {
+                maiorNumero = numeros[i];
+            }
+        }
+
+        document.write("O maior número do vetor é: " + maiorNumero);
+        */
+
+        /* 6) Crie um vetor contendo 10 números inteiros e um segundo vetor inicialmente vazio. 
+        // Percorra o primeiro vetor e, utilizando uma estrutura condicional, adicione ao segundo vetor somente os números pares. 
+        // Ao final, exiba os dois vetores.
+
+        const numeros = [];
+        const numerosPares = [];
+        let i 
+
+        for (i = 0; i < 10; i++){
+            valores = parseInt(prompt("Digite um número inteiro qualquer: "));
+            numeros.push(valores);
+
+            if(valores % 2 == 0){
+                numerosPares.push(valores);
+            }
+        }
+
+        document.write("Vetor com todos os números: "+ numeros + "<br>" + "Vetor com apenas números pares: " + numerosPares);
+        */
+
+        /* 7) Crie um vetor vazio para armazenar informações de 5 alunos. 
+        // Para cada aluno, solicite o nome e a idade. Armazene as informações de cada aluno dentro do vetor. 
+        // Ao final, percorra o vetor e exiba o nome e a idade de cada aluno.
+
+        const nomes = [];
+        const idade = [];
+        let i
+        for (i = 0; i < 5; i++) {
+            registro = prompt("Digite o nome deste(a) aluno(a): ");
+            nomes.push(registro);
+
+            idades = parseInt(prompt("Agora, digite a idade dele(a): "));
+            idade.push(idades);
+        }
+
+        document.write("--------------- Lista de Alunos ---------------" + "<br>" + "Nome    |    Idade" + "<br>");
+        for (let i = 0; i < 5; i++) {
+            document.write(nomes[i] + " - " + idade[i] + " anos<br>");
+        }
+        */
+
+        /* 8) Solicite ao usuário 5 números e armazene-os no vetor. Depois:
+        // a) Percorra o vetor e calcule a soma dos números;
+        // b) Calcule a média;
+        // c) Percorra novamente o vetor;
+        // d) Conte quantos números estão acima da média;
+        // e) Exiba a média e a quantidade de números acima dela.
+
+        const numeros = [];
+        let media = 0;
+        let soma = 0;
+        let contadorAcima = 0;
+        let i
+        for (i = 0; i < 5; i++){
+            valores = parseFloat(prompt("Digite um número qualquer: "));
+            numeros.push(valores);
+
+            soma = soma + valores
+
+        }
+
+        media = soma / numeros.length
+
+        for(i = 0; i < 5; i++){
+            if(numeros[i] > media){
+                contadorAcima++
+            }
+        }
+
+        document.write ("Vetor: " + numeros + "<br>" + "A média do vetor é de: "+ media + " com "+ contadorAcima + " números acima de seu valor.");
+        */
+
+        /* 9) Crie um vetor contendo 10 nomes. Solicite ao usuário um nome que deverá ser pesquisado no vetor. 
+        // Percorra o vetor utilizando uma estrutura de repetição e verifique, por meio de uma estrutura condicional, se o nome informado está presente. 
+        // Caso o nome seja encontrado, informe que ele foi localizado e sua posição no vetor. 
+        // Caso contrário, informe que o nome não foi encontrado.
+
+        const nomes = [];
+        let i
+        for (i = 0; i < 10; i++) {
+            registro = prompt("Digite um nome qualquer para a "+ (i + 1) +"ª posição: ");
+            nomes.push(registro);
+        }
+
+        let nomeBuscar = prompt("Digite o nome que deseja buscar no vetor: ");
+        let itExist = false;
+        let nameFoundIdx = -1;
+
+        for (i = 0; i < 10; i++) {
+            if (nomes[i] === nomeBuscar) {
+                itExist = true;
+                nameFoundIdx = i;
+                break;
+            }
+        }
+
+        if (itExist) {
+            alert("O nome '" + nomeBuscar + "' foi LOCALIZADO no vetor na posição (índice): " + nameFoundIdx);
+        } else {
+            alert("O nome '" + nomeBuscar + "' NÃO foi encontrado na lista.");
+        }
+        */
+       
+        // 10) Crie um programa que possua inicialmente um vetor vazio para armazenar números. 
+        // O programa deverá apresentar repetidamente um menu com as seguintes opções:
+        // a) Adicionar um número ao vetor;
+        // b) Mostrar todos os números;
+        // c) Mostrar somente os números pares;
+        // d) Mostrar o maior número;
+        // e) Calcular e mostrar a média dos números;
+        // f) Sair.
+        
+        // O programa deverá utilizar uma estrutura de repetição para manter o menu funcionando até que o usuário escolha a opção de saída.
+        // Cada opção deverá executar uma operação diferente sobre o vetor.
+
+    </script>
+</body>
+
+</html>
